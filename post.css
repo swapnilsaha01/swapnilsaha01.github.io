@@ -25,3 +25,7 @@ body::before { display:none; }
   .math-block,pre { padding:17px 13px; }
   .post-body p { font-size:16px; }
 }
+
+:root { --bg:#fbfaf7; --surface:#fffefa; --surface2:#f0f1ed; --border:#deded9; --text:#24313a; --muted:#39434a; --accent:#365c78; --accent-dim:#f0f1ed; }
+.post-title { font-size:clamp(33px,4.5vw,44px); letter-spacing:-.03em; }
+.post-wrap { padding-top:48px; }
