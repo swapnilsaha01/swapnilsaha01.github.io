@@ -512,21 +512,31 @@ tr:hover td { background: var(--surface); }
 .katex-display { overflow-x: auto; }
 .katex { font-size: 1.05em; }
 </style>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../post.css">
+<script src="../site.js" defer></script>
 </head>
 <body>
 
-<header>
-  <a href="../index.html" class="logo">SS</a>
-  <nav>
-    <a href="../index.html#about">About</a>
-    <a href="../index.html#research">Research</a>
-    <a href="../blog.html">Blog</a>
-    <a href="../index.html#contact">Contact</a>
-    <a href="../CV1.pdf" class="nav-cta" target="_blank">CV ↗</a>
-  </nav>
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="wordmark" href="../index.html">Swapnil Saha<span class="wordmark-dot">.</span></a>
+    <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../talks.html">Talks</a>
+      <a href="../teaching.html">Teaching</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../blog.html" aria-current="page">Blog</a>
+      <a href="../contact.html">Contact</a>
+      <a class="cv-link" href="../cv.html" data-cv-link data-pdf="../CV1.pdf">CV <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
 </header>
 
-<div class="post-wrap">
+<main class="post-wrap" id="main">
 
   <!-- POST HEADER -->
   <div class="post-eyebrow">Statistics · Monte Carlo Methods</div>
@@ -931,11 +941,11 @@ for n in [100, 1_000, 10_000, 100_000, 1_000_000]:
   </div><!-- end post-body -->
 
   <div class="post-footer">
-    <a href="https://swapnilsaha01.github.io/#blog">← All posts</a>
+    <a href="../blog.html">← All posts</a>
     <span class="sig">— Swapnil Saha</span>
   </div>
 
-</div><!-- end post-wrap -->
+</main><!-- end post-wrap -->
 
 </body>
 </html>
